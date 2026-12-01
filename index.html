@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FITCOM 360 | Personal Trainer — treino presencial e online</title>
+  <meta name="description" content="Treinos personalizados, presenciais ou online, para você alcançar resultados reais com segurança e consistência. Agende sua aula com a FITCOM.">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:title" content="FITCOM 360 — Seu corpo, sua evolução.">
+  <meta property="og:description" content="Personal trainer presencial e online. Treinos personalizados com segurança e consistência.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="preload" href="assets/img/hero.webp" as="image" media="(min-width: 761px)">
+  <link rel="preload" href="assets/img/hero-m.webp" as="image" media="(max-width: 760px)">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ExerciseGym","name":"FITCOM 360","description":"Personal trainer: treino presencial, online e acompanhamento personalizado.","sameAs":["https://www.instagram.com/fitcom.360"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="header__logo" href="#topo" aria-label="FITCOM 360 — início">
+        <img src="assets/img/logo.png" alt="FITCOM 360" width="120" height="59">
+      </a>
+      <nav class="header__nav" aria-label="Principal">
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#planos">Planos</a>
+        <a href="#resultados">Resultados</a>
+      </nav>
+      <a class="btn btn--sm btn--primary header__cta" href="#contato" data-cta="agendar">Agendar aula</a>
+      <button class="header__burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU MOBILE -->
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__nav" aria-label="Menu mobile">
+      <a href="#sobre">Sobre</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#planos">Planos</a>
+      <a href="#resultados">Resultados</a>
+    </nav>
+    <a class="btn btn--primary btn--block" href="#contato" data-cta="agendar">Agendar aula</a>
+  </div>
+
+  <main id="conteudo">
+    <!-- 01 HERO -->
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="hero__media" data-parallax="0.12">
+        <picture>
+          <source media="(max-width: 760px)" srcset="assets/img/hero-m.webp">
+          <img src="assets/img/hero.webp" alt="Turma da FITCOM reunida na praia após o treino" width="1764" height="1452" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__slash" aria-hidden="true"></div>
+
+      <div class="wrap hero__content">
+        <p class="hero__kicker" data-hero="1">Personal trainer · presencial e online</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span data-hero="2">Seu corpo,</span></span>
+          <span class="line"><span data-hero="3">sua <em>evolução.</em></span></span>
+        </h1>
+        <p class="hero__lead" data-hero="4">Treinos personalizados, presenciais ou online, para você alcançar resultados reais com segurança e consistência.</p>
+        <div class="hero__actions" data-hero="5">
+          <a class="btn btn--primary" href="#contato" data-cta="comecar">Começar agora</a>
+          <a class="btn btn--ghost" href="#planos">Ver planos</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#sobre" aria-label="Rolar para a próxima seção"><span></span></a>
+    </section>
+
+    <!-- 02 SOBRE -->
+    <section class="sobre section" id="sobre" aria-labelledby="sobre-title">
+      <div class="wrap sobre__grid">
+        <div class="sobre__text">
+          <h2 class="display" id="sobre-title" data-reveal>Treino que se encaixa em você, não o contrário.</h2>
+          <p class="sobre__p" data-reveal>Na FITCOM, o treino parte do seu objetivo: avaliação, plano sob medida e acompanhamento de perto, para evoluir rápido e com segurança.</p>
+          <ul class="sobre__list" data-reveal>
+            <li>Melhora o condicionamento físico</li>
+            <li>Fortalece músculos e articulações</li>
+            <li>Ajuda a prevenir lesões</li>
+            <li>Aumenta a disposição no dia a dia</li>
+          </ul>
+        </div>
+        <div class="sobre__media" data-reveal="group">
+          <figure class="sobre__fig sobre__fig--a">
+            <img src="assets/img/turma-sobre.webp" alt="Alunos e instrutor da FITCOM posando na praia com bambolês de treino" width="656" height="565" loading="lazy" data-parallax="0.06">
+          </figure>
+          <figure class="sobre__fig sobre__fig--b">
+            <img src="assets/img/treinador.webp" alt="Instrutor da FITCOM sorrindo, de braços cruzados" width="460" height="594" loading="lazy">
+          </figure>
+          <div class="sobre__ring" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="290 40"/><path d="M60 3 l-9 10 h18z" fill="currentColor"/></svg>
+            <span>360°</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 DEPOIMENTOS -->
+    <section class="dep section" id="depoimentos" aria-labelledby="dep-title" aria-roledescription="carrossel">
+      <div class="wrap dep__head">
+        <div>
+          <h2 class="display" id="dep-title" data-reveal>Quem treina com a gente conta como foi.</h2>
+          <p class="dep__sub" data-reveal>Mensagens reais de alunos, enviadas por WhatsApp e Instagram.</p>
+        </div>
+        <div class="dep__ctrl" data-reveal>
+          <span class="dep__count" id="dep-count" aria-live="off">01 / 09</span>
+          <button class="dep__btn" id="dep-play" type="button" aria-label="Pausar a passagem automática" aria-pressed="false"><span class="dep__ico dep__ico--pause" aria-hidden="true"></span></button>
+          <button class="dep__btn" id="dep-prev" type="button" aria-label="Depoimento anterior"><span class="dep__ico dep__ico--prev" aria-hidden="true"></span></button>
+          <button class="dep__btn" id="dep-next" type="button" aria-label="Próximo depoimento"><span class="dep__ico dep__ico--next" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <div class="dep__viewport" id="dep-viewport" tabindex="0" aria-label="Depoimentos de alunos. Use as setas do teclado para navegar." aria-live="off">
+        <ul class="dep__track" id="dep-track">
+          <li class="dep__slide" aria-label="Depoimento 1 de 9"><img src="assets/img/dep-1.webp" alt="Resposta a um story no Instagram: aluno parabeniza o treinador pelos resultados com as alunas e ele agradece" width="253" height="404" loading="eager" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 2 de 9"><img src="assets/img/dep-2.webp" alt="Conversa no Instagram: aluna Jamile diz que a aula é cansativa, mas vale a pena, e o treinador responde dando boas-vindas" width="406" height="500" loading="eager" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 3 de 9"><img src="assets/img/dep-3.webp" alt="Conversa de grupo no WhatsApp: alunas contam que sentiram o abdômen e as laterais depois do exercício" width="483" height="605" loading="eager" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 4 de 9"><img src="assets/img/dep-4.webp" alt="Conversa no WhatsApp com áudios transcritos: aluna conta que estava sedentária no primeiro dia e vai continuar firme" width="272" height="494" loading="lazy" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 5 de 9"><img src="assets/img/dep-5.webp" alt="Mensagem de aluna agradecendo o treino do dia e dizendo que foi uma nova jornada" width="312" height="118" loading="lazy" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 6 de 9"><img src="assets/img/dep-6.webp" alt="Comentário no Instagram de aluna que compartilha sua evolução e agradece ao treinador e à academia pelo apoio" width="491" height="322" loading="lazy" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 7 de 9"><img src="assets/img/dep-7.webp" alt="Conversa no Instagram: aluna pede o vídeo da aula para salvar e diz que adorou" width="347" height="381" loading="lazy" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 8 de 9"><img src="assets/img/dep-8.webp" alt="Conversa no Instagram: aluna Renata agradece a atenção na aula e diz que se sentiu acolhida" width="203" height="378" loading="lazy" draggable="false"></li>
+          <li class="dep__slide" aria-label="Depoimento 9 de 9"><img src="assets/img/dep-9.webp" alt="Conversa no WhatsApp: aluna diz que amou a aula e que foi bem divertida" width="227" height="241" loading="lazy" draggable="false"></li>
+        </ul>
+      </div>
+      <div class="dep__bar" aria-hidden="true"><span id="dep-bar"></span></div>
+    </section>
+
+    <!-- 04 PLANOS -->
+    <section class="planos section" id="planos" aria-labelledby="planos-title">
+      <div class="wrap">
+        <div class="planos__head">
+          <h2 class="display" id="planos-title" data-reveal>Escolha o ritmo da sua evolução.</h2>
+          <p class="planos__sub" data-reveal>Valores e condições são combinados após uma conversa sobre o seu objetivo.</p>
+        </div>
+        <div class="planos__grid" id="planos-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 RESULTADOS -->
+    <section class="resultados section" id="resultados" aria-labelledby="res-title">
+      <div class="wrap">
+        <h2 class="display" id="res-title" data-reveal>Gente de verdade, treinando de verdade.</h2>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Galeria de treinos. Role para o lado para ver mais.">
+        <figure class="rail__item"><img src="assets/img/rail-prancha.webp" alt="Aluna fazendo prancha na areia" width="431" height="405" loading="lazy"><figcaption>Prancha na areia</figcaption></figure>
+        <figure class="rail__item"><img src="assets/img/rail-corda.webp" alt="Aluna treinando com corda naval na praia" width="875" height="556" loading="lazy"><figcaption>Battle rope</figcaption></figure>
+        <figure class="rail__item"><img src="assets/img/rail-equipe.webp" alt="Equipe de alunas sentadas na areia ao pôr do sol" width="667" height="429" loading="lazy"><figcaption>Equipe ao pôr do sol</figcaption></figure>
+        <figure class="rail__item"><img src="assets/img/rail-funcional.webp" alt="Aluna fazendo elevação de joelho em treino funcional ao ar livre" width="482" height="824" loading="lazy"><figcaption>Funcional ao ar livre</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 06 CTA FINAL -->
+    <section class="cta" id="contato" aria-labelledby="cta-title">
+      <div class="wrap cta__grid">
+        <div class="cta__content">
+          <h2 class="display display--xl" id="cta-title" data-reveal>Sua evolução começa com uma decisão.</h2>
+          <p class="cta__p" data-reveal>Conte seu objetivo e escolha o melhor formato. A primeira conversa é o passo mais leve do caminho.</p>
+          <a class="btn btn--primary btn--lg" href="#" data-cta="agendar-final" data-reveal>Agendar minha aula</a>
+        </div>
+        <figure class="cta__photo" data-reveal>
+          <img src="assets/img/turma-cta.webp" alt="Turma da FITCOM reunida em um deck de madeira perto da praia" width="1016" height="650" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- 07 FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo.png" alt="FITCOM 360" width="150" height="74" loading="lazy">
+        <p>Seu corpo, sua evolução.</p>
+      </div>
+      <nav class="footer__col" aria-label="Rodapé">
+        <h3>Navegar</h3>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#planos">Planos</a>
+        <a href="#resultados">Resultados</a>
+      </nav>
+      <div class="footer__col">
+        <h3>Contato</h3>
+        <a href="https://www.instagram.com/fitcom.360" target="_blank" rel="noopener">Instagram @fitcom.360</a>
+        <a href="#" data-cta="agendar-final" id="footer-wa">WhatsApp</a>
+        <span id="footer-info"></span>
+      </div>
+    </div>
+    <div class="wrap footer__legal">
+      <small>© <span id="year">2026</span> FITCOM 360. Todos os direitos reservados.</small>
+      <small id="footer-reg"></small>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
