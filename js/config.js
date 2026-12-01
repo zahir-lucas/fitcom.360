@@ -4,7 +4,8 @@
 window.FITCOM = {
   contact: {
     // Somente dígitos com DDI+DDD. Ex.: "5571999999999". Vazio = usa o Instagram.
-    whatsapp: "",
+    whatsapp: "5575998254477",
+    whatsappDisplay: "(75) 99825-4477",
     whatsappMessage: "Olá! Quero agendar uma aula com a FITCOM.",
     instagram: "https://www.instagram.com/fitcom.360",
     // Textos opcionais exibidos no rodapé (ex.: endereço, horário, CREF).

@@ -16,17 +16,21 @@
 
   /* ---------- CTA: WhatsApp se configurado, senão Instagram ---------- */
   var c = cfg.contact || {};
-  var ctaHref = c.whatsapp
-    ? "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent(c.whatsappMessage || "")
-    : (c.instagram || "https://www.instagram.com/fitcom.360");
+  var hasWa = !!c.whatsapp;
+  var messages = {
+    agendar: "Olá! Quero agendar uma aula com a FITCOM.",
+    comecar: "Olá! Quero começar meu treino com a FITCOM.",
+    "agendar-final": c.whatsappMessage || "Olá! Quero agendar uma aula com a FITCOM."
+  };
+  function waLink(msg) { return "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent(msg); }
+  var ctaHref = hasWa ? waLink(messages["agendar-final"]) : (c.instagram || "https://www.instagram.com/fitcom.360");
   var external = /^https?:/.test(ctaHref);
+  function openOutside(a) { a.target = "_blank"; a.rel = "noopener"; }
   $$("[data-cta]").forEach(function (a) {
-    if (a.getAttribute("href") === "#" || a.getAttribute("href") === "#contato") {
-      // botão do header/seções leva ao bloco final; o CTA final e o rodapé abrem o contato.
-      if (a.dataset.cta === "agendar-final") { a.href = ctaHref; if (external) { a.target = "_blank"; a.rel = "noopener"; } }
-    }
+    if (hasWa) { a.href = waLink(messages[a.dataset.cta] || messages["agendar-final"]); openOutside(a); }
+    else if (a.dataset.cta === "agendar-final") { a.href = ctaHref; if (external) openOutside(a); }
   });
-  var wa = $("#footer-wa"); if (wa && !c.whatsapp) wa.hidden = true;
+  var wa = $("#footer-wa"); if (wa) { if (!hasWa) wa.hidden = true; else if (c.whatsappDisplay) wa.textContent = "WhatsApp " + c.whatsappDisplay; }
   if (c.info) $("#footer-info").textContent = c.info;
   if (c.registration) $("#footer-reg").textContent = c.registration;
   $("#year").textContent = new Date().getFullYear();
@@ -44,7 +48,7 @@
         '<h3 class="plan__name">' + esc(p.name) + "</h3>" +
         '<p class="plan__summary">' + esc(p.summary) + "</p>" + price + cond +
         '<ul class="plan__features">' + p.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
-        '<a class="btn btn--primary" data-cta="agendar-final" href="' + esc(ctaHref) + '"' + (external ? ' target="_blank" rel="noopener"' : "") + ">Quero este plano</a></article>";
+        '<a class="btn btn--primary" data-cta="plano" href="' + esc(hasWa ? waLink("Olá! Tenho interesse no plano " + p.name + " da FITCOM.") : ctaHref) + '"' + (external ? ' target="_blank" rel="noopener"' : "") + ">Quero este plano</a></article>";
     }).join("");
   }
 
